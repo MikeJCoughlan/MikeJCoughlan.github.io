@@ -21,7 +21,7 @@ Before that I was the founding data scientist at [Kerno](https://kerno.io), buil
 - [Industry Projects](/projects/industry) — Applied mathematics and data science for tech and manufacturing
 
 ## Selected Publications
-- [Dynamical network models for melt ponds on Arctic sea ice](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023847) – JG:Oceans, 2026
+- [Dynamical network models for melt ponds on Arctic sea ice](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023847) – JGR:Oceans, 2026
 - [Topological Data Analysis Detects Percolation Thresholds in Arctic Melt-Pond Evolution](https://arxiv.org/pdf/2212.07961) — Arxiv preprint, 2022
 - [A Hidden Layer of Meteorites Below the Ice Surface of Antarctica](https://research.manchester.ac.uk/files/30148017/POST-PEER-REVIEW-NON-PUBLISHERS.PDF) — Nature Communications, 2016
 

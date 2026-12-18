@@ -11,7 +11,7 @@ Applied mathematics and data science for real-world engineering and technology p
 
 ## AI Observability & Graph Analytics (Kerno)
 
-As head of research at [Kerno](https://kerno.io), I work on augmenting AI agents with observability data to proactively detect and fix production software issues. This involves graph analytics for microservice architectures — representing distributed systems as networks and applying graph-theoretic methods to identify anomalies, bottlenecks, and failure modes.
+As head of research at [Kerno](https://kerno.io), I worked on augmenting AI agents with observability data to proactively detect and fix production software issues. This involved graph analytics for microservice architectures — representing distributed systems as networks and applying graph-theoretic methods to identify anomalies, bottlenecks, and failure modes.
 
 ## Mathematical Study Groups with Industry
 
